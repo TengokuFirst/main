@@ -47,25 +47,24 @@
         <!-- Профиль -->
         <section class="profile-head">
 
-            <div class="avatar-box">
-                <button class="avatar-arrow prev" type="button" aria-label="Предыдущий аватар">
+            <div class="avatar-box" hidden>
+                <button class="avatar-arrow prev" type="button" aria-label="Предыдущий аватар" hidden>
                     ‹
                 </button>
 
                 <img
                     id="profile-avatar"
-                    src="assets/images/ava_1.jpg"
-                    alt="Аватар"
+                    alt="Аватар профиля"
                 >
 
-                <button class="avatar-arrow next" type="button" aria-label="Следующий аватар">
+                <button class="avatar-arrow next" type="button" aria-label="Следующий аватар" hidden>
                     ›
                 </button>
             </div>
 
             <div class="profile-name">
-                <h1>TengokuFirst</h1>
-                <p>Russian Federation, Krasnodar, Sochi · GMT+3</p>
+                <h1 id="profile-nickname"></h1>
+                <p id="profile-status" role="status" aria-live="polite">Загружаю данные профиля...</p>
 
                 <!-- Музыкальный плеер -->
                 <div class="mini-player">
@@ -104,51 +103,36 @@
             <!-- Ссылки профиля -->
             <div class="profile-actions">
 
-                <a
-                    class="link-row"
-                    href="https://t.me/TengokuNya"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
+                <a class="link-row" data-profile-source="telegram" hidden>
                     <span class="link-icon">
                         <img src="assets/images/Telegram.svg" alt="">
                     </span>
 
                     <span>
                         <small>TELEGRAM</small>
-                        <strong>@TengokuNya</strong>
+                        <strong data-profile-nickname></strong>
                     </span>
                 </a>
 
-                <a
-                    class="link-row"
-                    href="https://steamcommunity.com/id/tengokufirst/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
+                <a class="link-row" data-profile-source="steam" hidden>
                     <span class="link-icon">
                         <img src="assets/images/Steam.svg" alt="">
                     </span>
 
                     <span>
                         <small>STEAM</small>
-                        <strong>TengokuFirst</strong>
+                        <strong data-profile-nickname></strong>
                     </span>
                 </a>
 
-                <a
-                    class="link-row"
-                    href="https://github.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
+                <a class="link-row" data-profile-source="github" hidden>
                     <span class="link-icon">
                         <img src="assets/images/GitHub.svg" alt="">
                     </span>
 
                     <span>
                         <small>GITHUB</small>
-                        <strong>github.com</strong>
+                        <strong data-profile-nickname></strong>
                     </span>
                 </a>
 
@@ -156,16 +140,9 @@
         </section>
 
         <!-- О себе -->
-        <section class="description about-block">
+        <section class="description about-block" id="profile-about-section" hidden>
             <div>
-                <p>
-                    Привет, я Тенгоку, живу в Сочи, этот сайт я создал чтобы вы
-                    могли ознакомиться с моими увлечениями и в общем узнать обо мне.
-                    Я давно хотел сделать такой сайт но всё руки не доходили,
-                    о себе рассказать много не могу, но вот люблю людям помогать
-                    поэтому всегда хоть и себе во вред но помогаю всем кого знаю.
-                    Люблю играть в доту с друзьями и слушать музыку.
-                </p>
+                <p id="profile-about"></p>
             </div>
         </section>
 
